@@ -6,7 +6,7 @@ Codewars is a website that features coding challenges (called Katas) in many dif
 
 Users also get a ranking from kyu beginner (kyu 7/8) to proficient (kyu 1/2).
 
-![rank 2](https://raw.githubusercontent.com/guille0/codewars/blob/master/codewars.png)
+![rank 2](https://raw.githubusercontent.com/guille0/codewars/codewars.png)
 
 These are my solutions to some of my favourite katas.
 ### 1 kyu:
